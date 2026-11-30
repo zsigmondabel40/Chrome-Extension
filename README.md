@@ -145,18 +145,10 @@ AUDIT.md          publication audit
 
 ## Learning
 
-> **To do before submitting:** write this section yourself, in your own words.
-> It is graded on what *you* learned and can explain. Some points you could
-> cover:
->
-> - Why the timer lives in `chrome.alarms` and the background service worker
->   instead of a `setInterval` in the page (Manifest V3 service workers sleep).
-> - The difference between `chrome.storage` and `localStorage`.
-> - How OAuth works here, and why every app needs its own client ID.
-> - Chrome's "On startup" setting overriding the new tab page, and how the
->   extension works around it.
-> - How writing the PM document and acceptance criteria first shaped the
->   build, and a challenge you hit and how you approached it.
+The hardest part was connecting Google Calendar: I had to set up my own
+Google login settings, and I learned that every extension needs its own ID so
+Google knows which app is asking for access. Writing the PM document with a
+clear list of requirements before building made it much easier to check.
 
 ## Limitations and assistance
 
