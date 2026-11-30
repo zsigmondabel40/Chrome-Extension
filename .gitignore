@@ -1,0 +1,13 @@
+# Packed builds: rebuild from focus-tab/ when needed, do not commit
+*.zip
+*.crx
+
+# Private signing key created by "Pack extension" — never commit
+*.pem
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
