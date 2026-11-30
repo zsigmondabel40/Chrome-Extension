@@ -174,8 +174,9 @@ clear list of requirements before building made it much easier to check.
 **Assistance**
 
 - Built with help from Claude (Anthropic), an AI assistant, which wrote most
-  of the HTML, CSS and JavaScript from my PM document and tested the
-  unpacked extension in a headless Chromium.
+  of the HTML, CSS and JavaScript from my PM document, tested the unpacked
+  extension in a headless Chromium, and helped write this README and the
+  audit.
 - Idea and layout inspired by [Momentum](https://momentumdash.com); no
   Momentum code or assets are used.
 - APIs: [Chrome extension APIs](https://developer.chrome.com/docs/extensions/reference/api)
